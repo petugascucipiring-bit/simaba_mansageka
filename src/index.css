@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --app-bg: #f8fafc;
+  --app-bg-alt: #f1f5f9;
+  --app-surface: #ffffff;
+  --app-text: #0f172a;
+  --app-accent: #0052ff;
+  --app-accent-hover: #0041cc;
+  --app-accent-border: #1d4ed8;
+  --app-accent-soft: #eff6ff;
+  --app-accent-soft-text: #0052ff;
+}
+
+html.dark {
+  --app-bg: #020617;
+  --app-bg-alt: #020617;
+  --app-surface: #0f172a;
+  --app-text: #f1f5f9;
+  --app-accent: #0052ff;
+  --app-accent-hover: #2563eb;
+  --app-accent-border: #1d4ed8;
+  --app-accent-soft: rgba(37, 99, 235, 0.2);
+  --app-accent-soft-text: #93c5fd;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--app-bg);
+    color: var(--app-text);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SIMABA MANSAGEKA — MAN 1 Gunungkidul",
+  "description": "Sistem Informasi Manajemen Absensi, Bimbingan, dan Akademik MAN 1 Gunungkidul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
